@@ -73,13 +73,7 @@ https://github.com/user-attachments/assets/cf8dece6-2705-4153-b679-37d9c010f4e6
 
 一个咖啡机控制界面示例，展示了多种咖啡类型选择、进度显示、设置界面等复杂 UI 组件的使用。
 
-### 📹 两轮车-示例1
-
-<a href="examples/Dashcam/"><img src="examples/Dashcam/ScreenShot_1.png" alt="两轮车界面示例" width="400"></a>
-
-两轮车单页面示例，包含状态指示、导航信息、设备连接状态等常用嵌入式设备 UI 元素。
-
-### 🛴 两轮车-示例2
+### 🛴 两轮车-示例1
 
 <a href="examples/dashcam_1024_600/"><img src="examples/dashcam_1024_600/ScreenShot_1.png" alt="行车记录仪界面示例" width="400"></a>
 
@@ -90,6 +84,17 @@ https://github.com/user-attachments/assets/cf8dece6-2705-4153-b679-37d9c010f4e6
 <a href="examples/TimelineAnimation/"><img src="examples/TimelineAnimation/ScreenShot_1.png" alt="时间轴动画示例" width="400"></a>
 
 时间轴动画示例，展示了通过时间轴编排实现多元素联动动画的页面效果。
+
+### 🎮 互动小游戏
+
+以下示例均使用 BEKEN LVGL UI Designer 搭建，覆盖手势轨迹、碰撞判定、实时计分与动画编排等交互场景，点击图片可查看完整动图。
+
+| | |
+| :---: | :---: |
+| <a href="picture/LVGL_16-45-47_mid.gif"><img src="picture/LVGL_16-45-47_mid.gif" alt="切水果示例" width="320"></a> | <a href="picture/LVGL_16-47-11_mid.gif"><img src="picture/LVGL_16-47-11_mid.gif" alt="像素鸟示例" width="320"></a> |
+| **🍉 切水果** — 木纹桌面上的手势切水果玩法，滑动屏幕绘制刀光轨迹，切中水果获得分数与连击加成，顶部实时显示得分、连击提示、生命值与暂停按钮。 | **🐦 像素鸟** — 经典飞行躲避玩法，点击屏幕控制小鸟穿越霓虹渐变管道，实时记录当前分数与最高分。 |
+| <a href="picture/LVGL_16-47-55_mid.gif"><img src="picture/LVGL_16-47-55_mid.gif" alt="叠叠乐示例" width="320"></a> | <a href="picture/LVGL_16-55-58_mid.gif"><img src="picture/LVGL_16-55-58_mid.gif" alt="打砖块示例" width="320"></a> |
+| **🏠 叠叠乐** — 点击屏幕放下彩色小屋，方块越叠越高、分数随之增长，配合卡通天空、云朵与草地背景，展示轻量级的堆叠玩法。 | **🧱 打砖块** — 复古打砖块玩法，底部挡板与弹球击碎发光砖块，顶部展示 Score / Level / Life，支持自动发球（AUTO LAUNCH）。 |
 
 更多示例，请查看 <a href="examples/">项目示例</a>
 
