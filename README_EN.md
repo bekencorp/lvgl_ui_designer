@@ -67,7 +67,7 @@ We provide multiple complete project examples to help you quickly understand and
 
 A coffee machine control interface example that demonstrates the use of complex UI components such as multiple coffee type selection, progress display, and settings interface.
 
-### 🛴 Two-Wheeler - Example 1
+### 🛴 Two-Wheeler
 
 <a href="examples/dashcam_1024_600/"><img src="examples/dashcam_1024_600/ScreenShot_1.png" alt="Dashcam Interface Example" width="400"></a>
 
@@ -75,20 +75,20 @@ A dashcam example showcasing multi-page embedded device UI design including vide
 
 ### ⏱️ Timeline Animation
 
-<a href="examples/TimelineAnimation/"><img src="examples/TimelineAnimation/ScreenShot_1.png" alt="Timeline Animation Example" width="400"></a>
+<a href="examples/TimelineAnimation/"><img src="examples/TimelineAnimation/LVGL_10-12-20_mid%20(1).gif" alt="Timeline Animation Example" width="400"></a>
 
 A timeline animation example that demonstrates coordinated multi-element transitions orchestrated with timeline sequencing.
 
 ### 🎮 Mini Games
 
-The following examples are all built with BEKEN LVGL UI Designer, covering interaction scenarios such as gesture trails, collision detection, real-time scoring, and animation sequencing. Click an image to view the full animation.
+The following examples are all built with BEKEN LVGL UI Designer, covering interaction scenarios such as gesture trails, collision detection, real-time scoring, and animation sequencing. Click an image to open the corresponding complete project.
 
 | | |
 | :---: | :---: |
-| <a href="picture/LVGL_16-45-47_mid.gif"><img src="picture/LVGL_16-45-47_mid.gif" alt="Fruit Slice Example" width="320"></a> | <a href="picture/LVGL_16-47-11_mid.gif"><img src="picture/LVGL_16-47-11_mid.gif" alt="Pixel Bird Example" width="320"></a> |
-| **🍉 Fruit Slice** — Swipe across the wooden tabletop to draw a glowing blade trail, slice fruit to earn points and combo bonuses, with score, combo prompts, lives, and a pause button shown at the top. | **🐦 Pixel Bird** — A classic dodge-and-fly game: tap the screen to guide the bird through neon gradient pipes while the current score and best score are tracked in real time. |
-| <a href="picture/LVGL_16-47-55_mid.gif"><img src="picture/LVGL_16-47-55_mid.gif" alt="Stack-Up Example" width="320"></a> | <a href="picture/LVGL_16-55-58_mid.gif"><img src="picture/LVGL_16-55-58_mid.gif" alt="Brick Breaker Example" width="320"></a> |
-| **🏠 Stack-Up** — Tap the screen to drop colorful houses; the blocks stack higher and the score grows, set against a cartoon sky with clouds and grass for a lightweight stacking experience. | **🧱 Brick Breaker** — A retro brick-breaking game: the paddle and ball smash glowing bricks, with Score / Level / Life at the top and auto launch support. |
+| <a href="examples/fruit_ninja/"><img src="picture/LVGL_16-45-47_mid.gif" alt="Fruit Slice Example" width="320"></a> | <a href="examples/FLappybird/"><img src="picture/LVGL_16-47-11_mid.gif" alt="Pixel Bird Example" width="320"></a> |
+| **🍉 Fruit Slice** | **🐦 Pixel Bird** |
+| <a href="examples/StackingGame/"><img src="picture/LVGL_16-47-55_mid.gif" alt="Stack-Up Example" width="320"></a> | <a href="examples/brick_breaker/"><img src="picture/LVGL_16-55-58_mid.gif" alt="Brick Breaker Example" width="320"></a> |
+| **🏠 Stack-Up** | **🧱 Brick Breaker** |
 
 For more examples, please check <a href="examples/">Project Examples</a>
 
@@ -99,9 +99,10 @@ For more examples, please check <a href="examples/">Project Examples</a>
 
 - 📧 **Issue Feedback** - If you encounter problems or have feature suggestions, please submit an [Issue](../../issues)
 - 💬 **Community Discussion** - Join our community groups to communicate with other developers
-  - **QQ Group**: 834429661 (BEKEN LVGL UI DESIGNER)
-  
-    ![QQ Group QR Code](doc/images/qrcode1.png)
+
+**QQ Group**: 834429661 (BEKEN LVGL UI DESIGNER)
+
+![QQ Group QR Code](doc/images/qrcode1.png)
 
 ## 🤝 Contributing
 
